@@ -9,7 +9,7 @@ git clone git@github.com:SwordofMorning/Litelog.git
 git clone https://github.com/SwordofMorning/Litelog.git
 ```
 
-Alternatively, you can download the zip file to your Linux computer and extract its contents using the `tar -xvf` command.
+&emsp;&emsp;Alternatively, you can download the zip file to your Linux computer and extract its contents using the `tar -xvf` command.
 
 ## 2. Prebuild
 
@@ -22,21 +22,21 @@ SET(CMAKE_C_COMPILER aarch64-none-linux-gnu-gcc)
 SET(CMAKE_CXX_COMPILER aarch64-none-linux-gnu-c++)
 ```
 
-Feel free to modify these settings to use your preferred compiler, such as `musl`. If desired, you can also remove these lines to default to the system compiler.
+&emsp;&emsp;Feel free to modify these settings to use your preferred compiler, such as `musl`. If desired, you can also remove these lines to default to the system compiler.
 
-The choice of `aarch64-none-linux-gnu` is motivated by the goal of building a generic binary executable program for the ARM64 platform that adheres to the GNU/Linux standard.
+&emsp;&emsp;The choice of `aarch64-none-linux-gnu` is motivated by the goal of building a generic binary executable program for the ARM64 platform that adheres to the GNU/Linux standard.
 
 ### 2.2 CMake
 
 &emsp;&emsp;Verify that you have `cmake` installed on your computer.
 
-The project specifies the minimum required version of CMake using the following command:
+&emsp;&emsp;The project specifies the minimum required version of CMake using the following command:
 
 ```cmake
 CMAKE_MINIMUM_REQUIRED(VERSION 3.5)
 ```
 
-While compatibility with other versions has not been extensively tested, the project's simplicity should facilitate any necessary modifications with minimal effort.
+&emsp;&emsp;While compatibility with other versions has not been extensively tested, the project's simplicity should facilitate any necessary modifications with minimal effort.
 
 ### 2.3 Make
 
@@ -45,10 +45,11 @@ While compatibility with other versions has not been extensively tested, the pro
 ### 2.4 Output
 
 &emsp;&emsp;The build process generates two output files:
+
 1. `litelog`: The main program, located in the `bin` directory.
 2. `litelog_test`: The unit test program, located in the `test` directory.
 
-The names of these programs are defined in the `./CMakeLists.txt` file:
+&emsp;&emsp;The names of these programs are defined in the `./CMakeLists.txt` file:
 
 ```cmake
 SET(APP_NAME "litelog")

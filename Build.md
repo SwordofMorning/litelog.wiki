@@ -1,3 +1,5 @@
+# Build
+
 &emsp;&emsp;In this comprehensive guide, I will walk you through the process of building this project, providing detailed instructions and insights along the way.
 
 ## 1. Clone
@@ -5,8 +7,8 @@
 &emsp;&emsp;To get started, you can clone the repository using the `git clone` command:
 
 ```sh
-git clone git@github.com:SwordofMorning/Litelog.git
-git clone https://github.com/SwordofMorning/Litelog.git
+git clone git@github.com:SwordofMorning/litelog.git
+git clone https://github.com/SwordofMorning/litelog.git
 ```
 
 &emsp;&emsp;Alternatively, you can download the zip file to your Linux computer and extract its contents using the `tar -xvf` command.
@@ -48,12 +50,14 @@ CMAKE_MINIMUM_REQUIRED(VERSION 3.5)
 
 1. `litelog`: The main program, located in the `bin` directory.
 2. `litelog_test`: The unit test program, located in the `test` directory.
+3. `litelog_usage`: The example of calling litelog in other application, located in the `bin` directory.
 
 &emsp;&emsp;The names of these programs are defined in the `./CMakeLists.txt` file:
 
 ```cmake
 SET(APP_NAME "litelog")
 SET(TEST_NAME "litelog_test")
+SET(USAGE_NAME "litelog_usage")
 ```
 
 ## 3. Building
